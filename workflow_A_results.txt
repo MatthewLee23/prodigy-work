@@ -1,0 +1,902 @@
+[!] Structure contains gaps:
+	H GLU1 < Fragment 0 > H ASN52
+	H GLY53 < Fragment 1 > H TRP82
+	H LYS83 < Fragment 2 > H GLY100
+	H ASP101 < Fragment 3 > H SER128
+	H GLY133 < Fragment 4 > H LYS214
+	L ASP1 < Fragment 5 > L GLN27
+	L ASN28 < Fragment 6 > L GLU213
+	I GLU1 < Fragment 7 > I ASN52
+	I GLY53 < Fragment 8 > I TRP82
+	I LYS83 < Fragment 9 > I GLY100
+	I ASP101 < Fragment 10 > I SER128
+	I GLY133 < Fragment 11 > I LYS214
+	M ASP1 < Fragment 12 > M GLN27
+	M ASN28 < Fragment 13 > M GLU213
+
+##########################################
+[+] Parsed structure file 3qcu (4 chains, 856 residues)
+[+] No. of intermolecular contacts: 332
+[+] No. of charged-charged contacts: 12.0
+[+] No. of charged-polar contacts: 34.0
+[+] No. of charged-apolar contacts: 47.0
+[+] No. of polar-polar contacts: 26.0
+[+] No. of apolar-polar contacts: 103.0
+[+] No. of apolar-apolar contacts: 110.0
+[+] Percentage of apolar NIS residues: 39.39
+[+] Percentage of charged NIS residues: 20.00
+[++] Predicted binding affinity (kcal.mol-1):    -29.9
+[++] Predicted dissociation constant (M) at 25.0˚C:  1.1e-22
+[!] Structure contains gaps:
+	A ALA6 < Fragment 0 > A PHE65
+	A SER69 < Fragment 1 > A SER222
+	B GLN4 < Fragment 2 > B SER129
+	C ALA6 < Fragment 3 > C PHE65
+	C SER69 < Fragment 4 > C SER222
+	D VAL5 < Fragment 5 > D SER129
+	E ALA6 < Fragment 6 > E PHE65
+	E SER69 < Fragment 7 > E SER222
+	F VAL5 < Fragment 8 > F SER28
+	F THR31 < Fragment 9 > F ALA43
+	F GLU47 < Fragment 10 > F SER129
+	G ALA6 < Fragment 11 > G PHE65
+	G SER69 < Fragment 12 > G SER222
+	H GLN4 < Fragment 13 > H SER129
+
+##########################################
+[+] Parsed structure file 8im1 (8 chains, 1353 residues)
+[+] No. of intermolecular contacts: 370
+[+] No. of charged-charged contacts: 71.0
+[+] No. of charged-polar contacts: 54.0
+[+] No. of charged-apolar contacts: 128.0
+[+] No. of polar-polar contacts: 18.0
+[+] No. of apolar-polar contacts: 40.0
+[+] No. of apolar-apolar contacts: 59.0
+[+] Percentage of apolar NIS residues: 34.76
+[+] Percentage of charged NIS residues: 34.24
+[++] Predicted binding affinity (kcal.mol-1):    -29.8
+[++] Predicted dissociation constant (M) at 25.0˚C:  1.4e-22
+[!] Structure contains gaps:
+	L ASP1 < Fragment 0 > L ARG211
+	H GLN1 < Fragment 1 > H ARG219
+	A CYS35 < Fragment 2 > A PHE150
+	A ASN156 < Fragment 3 > A ALA1043
+	A MET1058 < Fragment 4 > A ASN323
+	B ARG2 < Fragment 5 > B ILE8
+
+##########################################
+[+] Parsed structure file 7c6a (4 chains, 810 residues)
+[+] No. of intermolecular contacts: 321
+[+] No. of charged-charged contacts: 14.0
+[+] No. of charged-polar contacts: 25.0
+[+] No. of charged-apolar contacts: 70.0
+[+] No. of polar-polar contacts: 21.0
+[+] No. of apolar-polar contacts: 77.0
+[+] No. of apolar-apolar contacts: 114.0
+[+] Percentage of apolar NIS residues: 41.85
+[+] Percentage of charged NIS residues: 20.26
+[++] Predicted binding affinity (kcal.mol-1):    -27.0
+[++] Predicted dissociation constant (M) at 25.0˚C:  1.6e-20
+[!] Structure contains gaps:
+	A GLN1 < Fragment 0 > A PHE35
+	A GLY35 < Fragment 1 > A LEU82
+	A THR83 < Fragment 2 > A GLY100
+	A PHE100 < Fragment 3 > A SER128
+	A SER132 < Fragment 4 > A LYS214
+	B ASN1 < Fragment 5 > B SER27
+	B SER27 < Fragment 6 > B ILE66
+	B SER66 < Fragment 7 > B VAL106
+	B GLY107 < Fragment 8 > B THR209
+	C ASN334 < Fragment 9 > C SER529
+	D ILE332 < Fragment 10 > D GLY528
+	E GLU1 < Fragment 11 > E TRP52
+	E ASP53 < Fragment 12 > E MET82
+	E ARG83 < Fragment 13 > E ASN100
+	E ASP101 < Fragment 14 > E SER215
+	F GLN1 < Fragment 15 > F PHE35
+	F GLY35 < Fragment 16 > F LEU82
+	F THR83 < Fragment 17 > F GLY100
+	F PHE100 < Fragment 18 > F SER128
+	F GLY133 < Fragment 19 > F LYS214
+	H GLU1 < Fragment 20 > H TRP52
+	H ASP53 < Fragment 21 > H MET82
+	H ARG83 < Fragment 22 > H ASN100
+	H ASP101 < Fragment 23 > H SER215
+	J ASP1 < Fragment 24 > J GLN27
+	J ASP28 < Fragment 25 > J CYS214
+	K ASN1 < Fragment 26 > K SER27
+	K SER27 < Fragment 27 > K ILE66
+	K SER66 < Fragment 28 > K VAL106
+	K GLY107 < Fragment 29 > K GLU210
+	L ASP1 < Fragment 30 > L GLN27
+	L ASP28 < Fragment 31 > L GLU213
+
+##########################################
+[+] Parsed structure file 8eoo (10 chains, 2110 residues)
+[+] No. of intermolecular contacts: 823
+[+] No. of charged-charged contacts: 41.0
+[+] No. of charged-polar contacts: 85.0
+[+] No. of charged-apolar contacts: 121.0
+[+] No. of polar-polar contacts: 65.0
+[+] No. of apolar-polar contacts: 231.0
+[+] No. of apolar-apolar contacts: 280.0
+[+] Percentage of apolar NIS residues: 37.52
+[+] Percentage of charged NIS residues: 19.25
+[++] Predicted binding affinity (kcal.mol-1):    -61.9
+[++] Predicted dissociation constant (M) at 25.0˚C:  3.9e-46
+[!] Structure contains gaps:
+	A MET1 < Fragment 0 > A SER437
+	A ALA449 < Fragment 1 > A GLU488
+	A ASN493 < Fragment 2 > A PHE866
+	B GLN1 < Fragment 3 > B SER114
+	C GLN1 < Fragment 4 > C SER123
+	D GLN3 < Fragment 5 > D LYS120
+
+##########################################
+[+] Parsed structure file 6ui1 (4 chains, 1206 residues)
+[+] No. of intermolecular contacts: 252
+[+] No. of charged-charged contacts: 24.0
+[+] No. of charged-polar contacts: 33.0
+[+] No. of charged-apolar contacts: 77.0
+[+] No. of polar-polar contacts: 13.0
+[+] No. of apolar-polar contacts: 51.0
+[+] No. of apolar-apolar contacts: 54.0
+[+] Percentage of apolar NIS residues: 35.86
+[+] Percentage of charged NIS residues: 27.47
+[++] Predicted binding affinity (kcal.mol-1):    -24.4
+[++] Predicted dissociation constant (M) at 25.0˚C:  1.2e-18
+##########################################
+[+] Parsed structure file 1grn.ent (2 chains, 388 residues)
+[+] No. of intermolecular contacts: 88
+[+] No. of charged-charged contacts: 9.0
+[+] No. of charged-polar contacts: 16.0
+[+] No. of charged-apolar contacts: 20.0
+[+] No. of polar-polar contacts: 8.0
+[+] No. of apolar-polar contacts: 15.0
+[+] No. of apolar-apolar contacts: 20.0
+[+] Percentage of apolar NIS residues: 40.14
+[+] Percentage of charged NIS residues: 27.60
+[++] Predicted binding affinity (kcal.mol-1):     -9.3
+[++] Predicted dissociation constant (M) at 25.0˚C:  1.5e-07
+[!] Structure contains gaps:
+	E ASP1 < Fragment 0 > E SER126
+	A ILE22 < Fragment 1 > A GLN52
+	A VAL69 < Fragment 2 > A THR312
+	A LYS319 < Fragment 3 > A LEU358
+	G ASP1 < Fragment 4 > G SER126
+	C PHE14 < Fragment 5 > C GLN52
+	C VAL69 < Fragment 6 > C THR312
+	C PRO322 < Fragment 7 > C LEU358
+	F ASP1 < Fragment 8 > F SER126
+	B TRP13 < Fragment 9 > B GLN52
+	B VAL69 < Fragment 10 > B LEU358
+	H GLN3 < Fragment 11 > H SER126
+	D THR23 < Fragment 12 > D GLN52
+	D PRO74 < Fragment 13 > D ILE307
+	D PHE323 < Fragment 14 > D LEU358
+
+##########################################
+[+] Parsed structure file 8cxr (8 chains, 1767 residues)
+[+] No. of intermolecular contacts: 429
+[+] No. of charged-charged contacts: 10.0
+[+] No. of charged-polar contacts: 53.0
+[+] No. of charged-apolar contacts: 100.0
+[+] No. of polar-polar contacts: 15.0
+[+] No. of apolar-polar contacts: 43.0
+[+] No. of apolar-apolar contacts: 208.0
+[+] Percentage of apolar NIS residues: 51.07
+[+] Percentage of charged NIS residues: 17.08
+[++] Predicted binding affinity (kcal.mol-1):    -21.8
+[++] Predicted dissociation constant (M) at 25.0˚C:  1.0e-16
+[!] Structure contains gaps:
+	A GLN14 < Fragment 0 > A ALA67
+	A LYS77 < Fragment 1 > A LEU176
+	A LYS187 < Fragment 2 > A PHE306
+	H VAL21 < Fragment 3 > H ALA145
+	L TYR22 < Fragment 4 > L GLY127
+
+##########################################
+[+] Parsed structure file 8dlr (3 chains, 505 residues)
+[+] No. of intermolecular contacts: 169
+[+] No. of charged-charged contacts: 10.0
+[+] No. of charged-polar contacts: 18.0
+[+] No. of charged-apolar contacts: 33.0
+[+] No. of polar-polar contacts: 12.0
+[+] No. of apolar-polar contacts: 38.0
+[+] No. of apolar-apolar contacts: 58.0
+[+] Percentage of apolar NIS residues: 35.77
+[+] Percentage of charged NIS residues: 19.72
+[++] Predicted binding affinity (kcal.mol-1):    -17.1
+[++] Predicted dissociation constant (M) at 25.0˚C:  3.1e-13
+##########################################
+[+] Parsed structure file 1y6k.ent (2 chains, 350 residues)
+[+] No. of intermolecular contacts: 56
+[+] No. of charged-charged contacts: 10.0
+[+] No. of charged-polar contacts: 14.0
+[+] No. of charged-apolar contacts: 10.0
+[+] No. of polar-polar contacts: 5.0
+[+] No. of apolar-polar contacts: 11.0
+[+] No. of apolar-apolar contacts: 6.0
+[+] Percentage of apolar NIS residues: 38.61
+[+] Percentage of charged NIS residues: 26.07
+[++] Predicted binding affinity (kcal.mol-1):     -8.6
+[++] Predicted dissociation constant (M) at 25.0˚C:  5.0e-07
+[!] Structure contains gaps:
+	L ASP1 < Fragment 0 > L ARG212
+	H VAL2 < Fragment 1 > H SER222
+	A ASP1 < Fragment 2 > A ARG212
+	C GLN3 < Fragment 3 > C PRO44
+	C LEU46 < Fragment 4 > C LYS150
+	C ASP152 < Fragment 5 > C HIS190
+	C VAL192 < Fragment 6 > C LYS208
+	E ASP1 < Fragment 7 > E ALA25
+	E LEU33 < Fragment 8 > E TYR49
+	E GLY57 < Fragment 9 > E SER65
+	E THR69 < Fragment 10 > E GLN90
+	E PHE99 < Fragment 11 > E CYS215
+	J ASP1 < Fragment 12 > J ARG212
+	G GLN3 < Fragment 13 > G GLU22
+	G LEU33 < Fragment 14 > G HIS55
+	G PRO59 < Fragment 15 > G ASN211
+	B GLU1 < Fragment 16 > B SER135
+	B THR142 < Fragment 17 > B SER222
+	D GLU1 < Fragment 18 > D SER56
+	D TYR59 < Fragment 19 > D SER134
+	D ALA144 < Fragment 20 > D GLU219
+	F VAL2 < Fragment 21 > F SER25
+	F SER30 < Fragment 22 > F GLY42
+	F GLY44 < Fragment 23 > F SER55
+	F GLU62 < Fragment 24 > F SER134
+	F SER139 < Fragment 25 > F PRO220
+	K GLU1 < Fragment 26 > K SER134
+	K GLY140 < Fragment 27 > K LYS221
+	I SER7 < Fragment 28 > I LEU20
+	I MET34 < Fragment 29 > I VAL48
+	I GLY66 < Fragment 30 > I ILE70
+	I ASN77 < Fragment 31 > I HIS99
+	I PHE106 < Fragment 32 > I SER134
+	I ALA143 < Fragment 33 > I GLY197
+	I CYS203 < Fragment 34 > I VAL214
+
+##########################################
+[+] Parsed structure file 7bm5 (12 chains, 2443 residues)
+[+] No. of intermolecular contacts: 1058
+[+] No. of charged-charged contacts: 31.0
+[+] No. of charged-polar contacts: 110.0
+[+] No. of charged-apolar contacts: 148.0
+[+] No. of polar-polar contacts: 89.0
+[+] No. of apolar-polar contacts: 306.0
+[+] No. of apolar-apolar contacts: 374.0
+[+] Percentage of apolar NIS residues: 37.61
+[+] Percentage of charged NIS residues: 19.87
+[++] Predicted binding affinity (kcal.mol-1):    -75.9
+[++] Predicted dissociation constant (M) at 25.0˚C:  2.3e-56
+[!] Structure contains gaps:
+	H ALA1 < Fragment 0 > H LEU255
+	H GLY265 < Fragment 1 > H SER317
+	H GLY321 < Fragment 2 > H PRO344
+	L ASP1 < Fragment 3 > L ILE224
+	L THR232 < Fragment 4 > L ARG334
+
+##########################################
+[+] Parsed structure file 5hcg (2 chains, 659 residues)
+[+] No. of intermolecular contacts: 244
+[+] No. of charged-charged contacts: 15.0
+[+] No. of charged-polar contacts: 17.0
+[+] No. of charged-apolar contacts: 43.0
+[+] No. of polar-polar contacts: 18.0
+[+] No. of apolar-polar contacts: 64.0
+[+] No. of apolar-apolar contacts: 87.0
+[+] Percentage of apolar NIS residues: 37.45
+[+] Percentage of charged NIS residues: 20.32
+[++] Predicted binding affinity (kcal.mol-1):    -22.8
+[++] Predicted dissociation constant (M) at 25.0˚C:  1.7e-17
+[!] Structure contains gaps:
+	L GLU1 < Fragment 0 > L PRO95
+	L ARG95 < Fragment 1 > L ARG108
+	B ALA512 < Fragment 2 > B ILE548
+	B GLN567 < Fragment 3 > B ASP664
+	A ALA32 < Fragment 4 > A CYS131
+	A LEU193 < Fragment 5 > A ILE309
+	A ASN325 < Fragment 6 > A TYR404
+	A GLN412 < Fragment 7 > A VAL505
+	C LYS1 < Fragment 8 > C VAL97
+	H GLN1 < Fragment 9 > H ILE52
+	H ILE53 < Fragment 10 > H LEU82
+	H ARG83 < Fragment 11 > H ALA100
+	H LYS101 < Fragment 12 > H THR112
+	I GLU1 < Fragment 13 > I PRO95
+	I ARG95 < Fragment 14 > I ARG108
+	D ALA32 < Fragment 15 > D CYS131
+	D LEU193 < Fragment 16 > D ILE309
+	D ASN325 < Fragment 17 > D TYR404
+	D GLN412 < Fragment 18 > D VAL505
+	E VAL513 < Fragment 19 > E ILE548
+	E GLN563 < Fragment 20 > E ASP664
+	G GLN1 < Fragment 21 > G ILE52
+	G ILE53 < Fragment 22 > G LEU82
+	G ARG83 < Fragment 23 > G ALA100
+	G LYS101 < Fragment 24 > G THR112
+	O GLU1 < Fragment 25 > O PRO95
+	O ARG95 < Fragment 26 > O ARG108
+	K PHE518 < Fragment 27 > K GLY547
+	K MET565 < Fragment 28 > K ASP664
+	J ALA32 < Fragment 29 > J VAL127
+	J CYS196 < Fragment 30 > J ILE309
+	J ASN325 < Fragment 31 > J TYR404
+	J GLN412 < Fragment 32 > J VAL505
+	M LYS1 < Fragment 33 > M VAL97
+	N GLN1 < Fragment 34 > N ILE52
+	N ILE53 < Fragment 35 > N LEU82
+	N ARG83 < Fragment 36 > N ALA100
+	N LYS101 < Fragment 37 > N THR112
+	F LYS1 < Fragment 38 > F VAL97
+
+##########################################
+[+] Parsed structure file 6opp (48 chains, 2535 residues)
+[+] No. of intermolecular contacts: 1359
+[+] No. of charged-charged contacts: 64.0
+[+] No. of charged-polar contacts: 110.0
+[+] No. of charged-apolar contacts: 278.0
+[+] No. of polar-polar contacts: 54.0
+[+] No. of apolar-polar contacts: 278.0
+[+] No. of apolar-apolar contacts: 575.0
+[+] Percentage of apolar NIS residues: 35.60
+[+] Percentage of charged NIS residues: 24.44
+[++] Predicted binding affinity (kcal.mol-1):    -92.2
+[++] Predicted dissociation constant (M) at 25.0˚C:  2.2e-68
+[!] Structure contains gaps:
+	A ASN532 < Fragment 0 > A ASN540
+	H GLU1 < Fragment 1 > H PRO133
+	H ASN140 < Fragment 2 > H ARG220
+	L SER0 < Fragment 3 > L GLU213
+
+##########################################
+[+] Parsed structure file 5nph (3 chains, 437 residues)
+[+] No. of intermolecular contacts: 201
+[+] No. of charged-charged contacts: 3.0
+[+] No. of charged-polar contacts: 21.0
+[+] No. of charged-apolar contacts: 31.0
+[+] No. of polar-polar contacts: 15.0
+[+] No. of apolar-polar contacts: 63.0
+[+] No. of apolar-apolar contacts: 68.0
+[+] Percentage of apolar NIS residues: 34.27
+[+] Percentage of charged NIS residues: 22.43
+[++] Predicted binding affinity (kcal.mol-1):    -21.2
+[++] Predicted dissociation constant (M) at 25.0˚C:  2.9e-16
+[!] Structure contains gaps:
+	A GLN1 < Fragment 0 > A TYR52
+	A GLY53 < Fragment 1 > A LEU82
+	A THR83 < Fragment 2 > A TYR100
+	A ALA101 < Fragment 3 > A LYS129
+	A GLY133 < Fragment 4 > A CYS216
+	B ASP1 < Fragment 5 > B GLN27
+	B TYR27 < Fragment 6 > B CYS214
+
+##########################################
+[+] Parsed structure file 8d54 (2 chains, 432 residues)
+[+] No. of intermolecular contacts: 139
+[+] No. of charged-charged contacts: 3.0
+[+] No. of charged-polar contacts: 12.0
+[+] No. of charged-apolar contacts: 19.0
+[+] No. of polar-polar contacts: 11.0
+[+] No. of apolar-polar contacts: 39.0
+[+] No. of apolar-apolar contacts: 55.0
+[+] Percentage of apolar NIS residues: 37.65
+[+] Percentage of charged NIS residues: 19.71
+[++] Predicted binding affinity (kcal.mol-1):    -15.1
+[++] Predicted dissociation constant (M) at 25.0˚C:  8.9e-12
+[!] Structure contains gaps:
+	D GLU369 < Fragment 0 > D TRP379
+	E MET368 < Fragment 1 > E TRP379
+	A PRO-5 < Fragment 2 > A LEU485
+	A ALA492 < Fragment 3 > A GLU656
+	B ASP-2 < Fragment 4 > B LEU654
+
+##########################################
+[+] Parsed structure file 6o8b.ent (4 chains, 1336 residues)
+[+] No. of intermolecular contacts: 249
+[+] No. of charged-charged contacts: 47.0
+[+] No. of charged-polar contacts: 25.0
+[+] No. of charged-apolar contacts: 83.0
+[+] No. of polar-polar contacts: 2.0
+[+] No. of apolar-polar contacts: 34.0
+[+] No. of apolar-apolar contacts: 58.0
+[+] Percentage of apolar NIS residues: 35.54
+[+] Percentage of charged NIS residues: 33.20
+[++] Predicted binding affinity (kcal.mol-1):    -24.8
+[++] Predicted dissociation constant (M) at 25.0˚C:  6.6e-19
+##########################################
+[+] Parsed structure file 5c2b (2 chains, 241 residues)
+[+] No. of intermolecular contacts: 64
+[+] No. of charged-charged contacts: 0.0
+[+] No. of charged-polar contacts: 2.0
+[+] No. of charged-apolar contacts: 14.0
+[+] No. of polar-polar contacts: 2.0
+[+] No. of apolar-polar contacts: 13.0
+[+] No. of apolar-apolar contacts: 33.0
+[+] Percentage of apolar NIS residues: 35.96
+[+] Percentage of charged NIS residues: 19.10
+[++] Predicted binding affinity (kcal.mol-1):    -10.5
+[++] Predicted dissociation constant (M) at 25.0˚C:  1.8e-08
+[!] Structure contains gaps:
+	A ASN7 < Fragment 0 > A HIS299
+	B GLN2 < Fragment 1 > B MET99
+	C THR1 < Fragment 2 > C SER133
+	C LYS136 < Fragment 3 > C GLU208
+	D ALA3 < Fragment 4 > D GLY95
+	D GLU105 < Fragment 5 > D ASP247
+
+##########################################
+[+] Parsed structure file 3tn0.ent (5 chains, 829 residues)
+[+] No. of intermolecular contacts: 333
+[+] No. of charged-charged contacts: 33.0
+[+] No. of charged-polar contacts: 39.0
+[+] No. of charged-apolar contacts: 91.0
+[+] No. of polar-polar contacts: 14.0
+[+] No. of apolar-polar contacts: 65.0
+[+] No. of apolar-apolar contacts: 91.0
+[+] Percentage of apolar NIS residues: 36.06
+[+] Percentage of charged NIS residues: 24.39
+[++] Predicted binding affinity (kcal.mol-1):    -30.1
+[++] Predicted dissociation constant (M) at 25.0˚C:  8.9e-23
+[!] Structure contains gaps:
+	L ASP1 < Fragment 0 > L CYS214
+	H GLN1 < Fragment 1 > H ASP52
+	H ALA53 < Fragment 2 > H CYS216
+
+##########################################
+[+] Parsed structure file 2rcs (2 chains, 430 residues)
+[+] No. of intermolecular contacts: 131
+[+] No. of charged-charged contacts: 8.0
+[+] No. of charged-polar contacts: 9.0
+[+] No. of charged-apolar contacts: 22.0
+[+] No. of polar-polar contacts: 9.0
+[+] No. of apolar-polar contacts: 36.0
+[+] No. of apolar-apolar contacts: 47.0
+[+] Percentage of apolar NIS residues: 34.86
+[+] Percentage of charged NIS residues: 21.41
+[++] Predicted binding affinity (kcal.mol-1):    -15.8
+[++] Predicted dissociation constant (M) at 25.0˚C:  2.4e-12
+[!] Structure contains gaps:
+	A GLN5 < Fragment 0 > A THR34
+	A ALA36 < Fragment 1 > A CYS259
+	B ALA0 < Fragment 2 > B SER128
+
+##########################################
+[+] Parsed structure file 5j56 (2 chains, 383 residues)
+[+] No. of intermolecular contacts: 67
+[+] No. of charged-charged contacts: 3.0
+[+] No. of charged-polar contacts: 14.0
+[+] No. of charged-apolar contacts: 18.0
+[+] No. of polar-polar contacts: 6.0
+[+] No. of apolar-polar contacts: 13.0
+[+] No. of apolar-apolar contacts: 13.0
+[+] Percentage of apolar NIS residues: 35.79
+[+] Percentage of charged NIS residues: 22.51
+[++] Predicted binding affinity (kcal.mol-1):    -10.0
+[++] Predicted dissociation constant (M) at 25.0˚C:  4.6e-08
+[!] Structure contains gaps:
+	A THR100 < Fragment 0 > A ILE127
+	A GLU139 < Fragment 1 > A ASP187
+	A SER207 < Fragment 2 > A TRP414
+	B LYS101 < Fragment 3 > B PRO117
+	B PRO144 < Fragment 4 > B GLU185
+	B HIS226 < Fragment 5 > B PHE356
+	B ASP390 < Fragment 6 > B GLU416
+	C VAL2 < Fragment 7 > C SER118
+	E VAL2 < Fragment 8 > E SER118
+
+##########################################
+[+] Parsed structure file 6c5w (4 chains, 736 residues)
+[+] No. of intermolecular contacts: 146
+[+] No. of charged-charged contacts: 15.0
+[+] No. of charged-polar contacts: 13.0
+[+] No. of charged-apolar contacts: 32.0
+[+] No. of polar-polar contacts: 8.0
+[+] No. of apolar-polar contacts: 28.0
+[+] No. of apolar-apolar contacts: 50.0
+[+] Percentage of apolar NIS residues: 44.25
+[+] Percentage of charged NIS residues: 25.45
+[++] Predicted binding affinity (kcal.mol-1):    -13.6
+[++] Predicted dissociation constant (M) at 25.0˚C:  1.1e-10
+[!] Structure contains gaps:
+	A GLN5 < Fragment 0 > A PRO261
+	B VAL3 < Fragment 1 > B SER166
+	B LYS168 < Fragment 2 > B PHE262
+	C GLN3 < Fragment 3 > C GLY9
+	C LEU11 < Fragment 4 > C GLY26
+	C SER30 < Fragment 5 > C ARG38
+	C GLU44 < Fragment 6 > C VAL120
+	D GLN5 < Fragment 7 > D PRO262
+	E ASP2 < Fragment 8 > E SER166
+	E LYS168 < Fragment 9 > E PHE262
+	F GLN3 < Fragment 10 > F SER25
+	F SER30 < Fragment 11 > F ARG38
+	F GLU44 < Fragment 12 > F VAL120
+
+##########################################
+[+] Parsed structure file 7kdm (12 chains, 1252 residues)
+[+] No. of intermolecular contacts: 453
+[+] No. of charged-charged contacts: 24.0
+[+] No. of charged-polar contacts: 60.0
+[+] No. of charged-apolar contacts: 118.0
+[+] No. of polar-polar contacts: 17.0
+[+] No. of apolar-polar contacts: 97.0
+[+] No. of apolar-apolar contacts: 137.0
+[+] Percentage of apolar NIS residues: 37.92
+[+] Percentage of charged NIS residues: 21.62
+[++] Predicted binding affinity (kcal.mol-1):    -38.6
+[++] Predicted dissociation constant (M) at 25.0˚C:  4.7e-29
+[!] Structure contains gaps:
+	A LYS10 < Fragment 0 > A ASP43
+	A GLY45 < Fragment 1 > A GLY59
+	A PHE61 < Fragment 2 > A LYS76
+	A THR78 < Fragment 3 > A ILE115
+	A PRO117 < Fragment 4 > A ILE122
+	A LYS124 < Fragment 5 > A THR160
+	A GLY162 < Fragment 6 > A SER177
+	A LEU179 < Fragment 7 > A ILE181
+	A ASP198 < Fragment 8 > A VAL207
+	A LEU209 < Fragment 9 > A LEU222
+	A LEU227 < Fragment 10 > A VAL246
+	A LYS258 < Fragment 11 > A ILE309
+	A VAL311 < Fragment 12 > A LEU313
+	A ILE315 < Fragment 13 > A LEU322
+	A SER327 < Fragment 14 > A PRO330
+	A LEU332 < Fragment 15 > A LYS398
+	A ALA400 < Fragment 16 > A ALA429
+	A ILE431 < Fragment 17 > A LEU438
+	A GLY440 < Fragment 18 > A ILE441
+	A ALA443 < Fragment 19 > A PRO452
+	B LEU11 < Fragment 20 > B ASP43
+	B GLY45 < Fragment 21 > B GLY59
+	B PHE61 < Fragment 22 > B LYS76
+	B THR78 < Fragment 23 > B ILE115
+	B PRO117 < Fragment 24 > B ILE122
+	B LYS124 < Fragment 25 > B THR160
+	B GLY162 < Fragment 26 > B SER177
+	B LEU179 < Fragment 27 > B LYS188
+	B VAL199 < Fragment 28 > B VAL207
+	B LEU209 < Fragment 29 > B LEU222
+	B LEU227 < Fragment 30 > B VAL246
+	B LYS258 < Fragment 31 > B ILE309
+	B VAL311 < Fragment 32 > B LEU313
+	B ILE315 < Fragment 33 > B LEU322
+	B SER327 < Fragment 34 > B PRO330
+	B LEU332 < Fragment 35 > B LYS398
+	B ALA400 < Fragment 36 > B ALA429
+	B ILE431 < Fragment 37 > B LEU438
+	B GLY440 < Fragment 38 > B ILE441
+	B ALA443 < Fragment 39 > B PRO452
+	C GLN5 < Fragment 40 > C SER135
+	D GLN5 < Fragment 41 > D SER135
+
+##########################################
+[+] Parsed structure file 7d5p (4 chains, 1053 residues)
+[+] No. of intermolecular contacts: 265
+[+] No. of charged-charged contacts: 0.0
+[+] No. of charged-polar contacts: 22.0
+[+] No. of charged-apolar contacts: 17.0
+[+] No. of polar-polar contacts: 42.0
+[+] No. of apolar-polar contacts: 98.0
+[+] No. of apolar-apolar contacts: 86.0
+[+] Percentage of apolar NIS residues: 60.92
+[+] Percentage of charged NIS residues: 10.55
+[++] Predicted binding affinity (kcal.mol-1):    -18.8
+[++] Predicted dissociation constant (M) at 25.0˚C:  1.6e-14
+[!] Structure contains gaps:
+	H LEU3 < Fragment 0 > H SER25
+	H ASP27 < Fragment 1 > H ILE52
+	H ALA53 < Fragment 2 > H LEU82
+	H ARG83 < Fragment 3 > H ILE100
+	H ASP101 < Fragment 4 > H SER127
+	H THR135 < Fragment 5 > H LYS214
+	L GLU1 < Fragment 6 > L SER30
+	L SER31 < Fragment 7 > L GLU213
+	E SER419 < Fragment 8 > E TYR443
+	E SER450 < Fragment 9 > E SER541
+	E PHE550 < Fragment 10 > E PRO567
+	E GLY597 < Fragment 11 > E ASN645
+
+##########################################
+[+] Parsed structure file 6uyf (3 chains, 576 residues)
+[+] No. of intermolecular contacts: 190
+[+] No. of charged-charged contacts: 5.0
+[+] No. of charged-polar contacts: 13.0
+[+] No. of charged-apolar contacts: 20.0
+[+] No. of polar-polar contacts: 13.0
+[+] No. of apolar-polar contacts: 55.0
+[+] No. of apolar-apolar contacts: 84.0
+[+] Percentage of apolar NIS residues: 40.00
+[+] Percentage of charged NIS residues: 20.67
+[++] Predicted binding affinity (kcal.mol-1):    -18.0
+[++] Predicted dissociation constant (M) at 25.0˚C:  6.1e-14
+##########################################
+[+] Parsed structure file 5t93 (4 chains, 440 residues)
+[+] No. of intermolecular contacts: 128
+[+] No. of charged-charged contacts: 6.0
+[+] No. of charged-polar contacts: 13.0
+[+] No. of charged-apolar contacts: 27.0
+[+] No. of polar-polar contacts: 4.0
+[+] No. of apolar-polar contacts: 27.0
+[+] No. of apolar-apolar contacts: 51.0
+[+] Percentage of apolar NIS residues: 42.03
+[+] Percentage of charged NIS residues: 11.59
+[++] Predicted binding affinity (kcal.mol-1):    -15.1
+[++] Predicted dissociation constant (M) at 25.0˚C:  8.4e-12
+[!] Structure contains gaps:
+	A ALA7 < Fragment 0 > A CYS146
+	A VAL164 < Fragment 1 > A MET211
+	A THR224 < Fragment 2 > A PHE299
+	B ASP5 < Fragment 3 > B ASN340
+	C GLN11 < Fragment 4 > C VAL54
+	D GLN12 < Fragment 5 > D VAL57
+	D GLY206 < Fragment 6 > D LEU384
+	E GLN1 < Fragment 7 > E SER128
+
+##########################################
+[+] Parsed structure file 6gdg (5 chains, 997 residues)
+[+] No. of intermolecular contacts: 433
+[+] No. of charged-charged contacts: 44.0
+[+] No. of charged-polar contacts: 64.0
+[+] No. of charged-apolar contacts: 114.0
+[+] No. of polar-polar contacts: 20.0
+[+] No. of apolar-polar contacts: 75.0
+[+] No. of apolar-apolar contacts: 116.0
+[+] Percentage of apolar NIS residues: 42.96
+[+] Percentage of charged NIS residues: 24.31
+[++] Predicted binding affinity (kcal.mol-1):    -33.2
+[++] Predicted dissociation constant (M) at 25.0˚C:  4.3e-25
+[!] Structure contains gaps:
+	H GLU1 < Fragment 0 > H LEU82
+	H THR83 < Fragment 1 > H TYR100
+	H MET100 < Fragment 2 > H PRO126
+	H ASN133 < Fragment 3 > H ARG213
+	L ASN1 < Fragment 4 > L GLU27
+	L GLY27 < Fragment 5 > L ARG211
+	A GLN1 < Fragment 6 > A ARG40
+	A GLN43 < Fragment 7 > A ASN52
+	A SER53 < Fragment 8 > A LEU82
+	A THR83 < Fragment 9 > A ASN100
+	A ALA101 < Fragment 10 > A SER112
+	B GLY-2 < Fragment 11 > B GLU105
+
+##########################################
+[+] Parsed structure file 6sxi (4 chains, 643 residues)
+[+] No. of intermolecular contacts: 289
+[+] No. of charged-charged contacts: 6.0
+[+] No. of charged-polar contacts: 25.0
+[+] No. of charged-apolar contacts: 44.0
+[+] No. of polar-polar contacts: 20.0
+[+] No. of apolar-polar contacts: 90.0
+[+] No. of apolar-apolar contacts: 104.0
+[+] Percentage of apolar NIS residues: 33.61
+[+] Percentage of charged NIS residues: 19.75
+[++] Predicted binding affinity (kcal.mol-1):    -28.4
+[++] Predicted dissociation constant (M) at 25.0˚C:  1.5e-21
+[!] Structure contains gaps:
+	A ASP1 < Fragment 0 > A CYS214
+	B GLU1 < Fragment 1 > B PRO220
+	C ASP1 < Fragment 2 > C CYS214
+	D GLU1 < Fragment 3 > D ASN52
+	D ASN53 < Fragment 4 > D MET82
+	D ARG83 < Fragment 5 > D SER99
+	D TYR99 < Fragment 6 > D CYS216
+	E THR1 < Fragment 7 > E GLN624
+
+##########################################
+[+] Parsed structure file 8q6j (7 chains, 1490 residues)
+[+] No. of intermolecular contacts: 415
+[+] No. of charged-charged contacts: 18.0
+[+] No. of charged-polar contacts: 46.0
+[+] No. of charged-apolar contacts: 80.0
+[+] No. of polar-polar contacts: 26.0
+[+] No. of apolar-polar contacts: 106.0
+[+] No. of apolar-apolar contacts: 139.0
+[+] Percentage of apolar NIS residues: 37.66
+[+] Percentage of charged NIS residues: 20.43
+[++] Predicted binding affinity (kcal.mol-1):    -34.7
+[++] Predicted dissociation constant (M) at 25.0˚C:  3.3e-26
+[!] Structure contains gaps:
+	A TYR6 < Fragment 0 > A PRO261
+	B VAL3 < Fragment 1 > B SER166
+	B GLU170 < Fragment 2 > B PHE262
+	C ASN-1 < Fragment 3 > C GLY8
+	C ARG19 < Fragment 4 > C SER25
+	C GLY27 < Fragment 5 > C ARG38
+	C ALA40 < Fragment 6 > C PRO41
+	C LYS43 < Fragment 7 > C ALA49
+	C ILE51 < Fragment 8 > C ALA56
+	C THR58 < Fragment 9 > C ALA75
+	C ASN77 < Fragment 10 > C SER85
+	C PRO88 < Fragment 11 > C TYR104
+	C GLN107 < Fragment 12 > C ARG115
+
+##########################################
+[+] Parsed structure file 7kdu (6 chains, 611 residues)
+[+] No. of intermolecular contacts: 213
+[+] No. of charged-charged contacts: 11.0
+[+] No. of charged-polar contacts: 25.0
+[+] No. of charged-apolar contacts: 53.0
+[+] No. of polar-polar contacts: 8.0
+[+] No. of apolar-polar contacts: 49.0
+[+] No. of apolar-apolar contacts: 67.0
+[+] Percentage of apolar NIS residues: 37.85
+[+] Percentage of charged NIS residues: 21.50
+[++] Predicted binding affinity (kcal.mol-1):    -21.8
+[++] Predicted dissociation constant (M) at 25.0˚C:  1.0e-16
+[!] Structure contains gaps:
+	G GLU83 < Fragment 0 > G SER398
+	G GLY410 < Fragment 1 > G GLU492
+	H GLN1 < Fragment 2 > H LYS52
+	H ASP53 < Fragment 3 > H MET82
+	H ARG83 < Fragment 4 > H GLY100
+	H ASP101 < Fragment 5 > H SER128
+	H THR131 < Fragment 6 > H CYS216
+	L ASP1 < Fragment 7 > L PRO95
+	L THR96 < Fragment 8 > L GLU213
+	A GLU83 < Fragment 9 > A VAL127
+	A SER195 < Fragment 10 > A SER398
+	A GLY410 < Fragment 11 > A GLU492
+	B GLN1 < Fragment 12 > B LYS52
+	B ASP53 < Fragment 13 > B MET82
+	B ARG83 < Fragment 14 > B GLY100
+	B ASP101 < Fragment 15 > B SER128
+	B THR131 < Fragment 16 > B CYS216
+	C ASP1 < Fragment 17 > C PRO95
+	C THR96 < Fragment 18 > C GLU213
+
+##########################################
+[+] Parsed structure file 3idy.ent (6 chains, 1475 residues)
+[+] No. of intermolecular contacts: 370
+[+] No. of charged-charged contacts: 36.0
+[+] No. of charged-polar contacts: 34.0
+[+] No. of charged-apolar contacts: 60.0
+[+] No. of polar-polar contacts: 28.0
+[+] No. of apolar-polar contacts: 84.0
+[+] No. of apolar-apolar contacts: 128.0
+[+] Percentage of apolar NIS residues: 36.27
+[+] Percentage of charged NIS residues: 21.98
+[++] Predicted binding affinity (kcal.mol-1):    -29.1
+[++] Predicted dissociation constant (M) at 25.0˚C:  4.5e-22
+[!] Structure contains gaps:
+	A LEU5 < Fragment 0 > A ILE55
+	A THR181 < Fragment 1 > A VAL361
+	B GLU8 < Fragment 2 > B ASN345
+	E VAL1 < Fragment 3 > E SER119
+	E ALA136 < Fragment 4 > E ARG191
+	E SER193 < Fragment 5 > E LEU247
+	G THR5 < Fragment 6 > G ASN58
+	R VAL26 < Fragment 7 > R ASN167
+	R ILE177 < Fragment 8 > R ASN221
+	R ARG261 < Fragment 9 > R ASN336
+
+##########################################
+[+] Parsed structure file 7wkd (6 chains, 1118 residues)
+[+] No. of intermolecular contacts: 457
+[+] No. of charged-charged contacts: 48.0
+[+] No. of charged-polar contacts: 56.0
+[+] No. of charged-apolar contacts: 123.0
+[+] No. of polar-polar contacts: 18.0
+[+] No. of apolar-polar contacts: 75.0
+[+] No. of apolar-apolar contacts: 137.0
+[+] Percentage of apolar NIS residues: 41.72
+[+] Percentage of charged NIS residues: 25.16
+[++] Predicted binding affinity (kcal.mol-1):    -35.0
+[++] Predicted dissociation constant (M) at 25.0˚C:  2.1e-26
+[!] Structure contains gaps:
+	L ASP1 < Fragment 0 > L ASN212
+	H GLN1 < Fragment 1 > H TYR52
+	H GLY53 < Fragment 2 > H LEU82
+	H THR83 < Fragment 3 > H GLY100
+	H ASP101 < Fragment 4 > H ARG224
+
+##########################################
+[+] Parsed structure file 3cle (2 chains, 426 residues)
+[+] No. of intermolecular contacts: 135
+[+] No. of charged-charged contacts: 3.0
+[+] No. of charged-polar contacts: 11.0
+[+] No. of charged-apolar contacts: 12.0
+[+] No. of polar-polar contacts: 12.0
+[+] No. of apolar-polar contacts: 44.0
+[+] No. of apolar-apolar contacts: 53.0
+[+] Percentage of apolar NIS residues: 34.22
+[+] Percentage of charged NIS residues: 20.65
+[++] Predicted binding affinity (kcal.mol-1):    -15.8
+[++] Predicted dissociation constant (M) at 25.0˚C:  2.5e-12
+##########################################
+[+] Parsed structure file 3k9m.ent (4 chains, 704 residues)
+[+] No. of intermolecular contacts: 341
+[+] No. of charged-charged contacts: 15.0
+[+] No. of charged-polar contacts: 31.0
+[+] No. of charged-apolar contacts: 54.0
+[+] No. of polar-polar contacts: 14.0
+[+] No. of apolar-polar contacts: 84.0
+[+] No. of apolar-apolar contacts: 143.0
+[+] Percentage of apolar NIS residues: 34.05
+[+] Percentage of charged NIS residues: 28.27
+[++] Predicted binding affinity (kcal.mol-1):    -28.8
+[++] Predicted dissociation constant (M) at 25.0˚C:  7.4e-22
+[!] Structure contains gaps:
+	H GLN1 < Fragment 0 > H TYR52
+	H GLY53 < Fragment 1 > H TRP82
+	H LYS83 < Fragment 2 > H SER100
+	H ASP101 < Fragment 3 > H SER128
+	H GLY134 < Fragment 4 > H LYS214
+	A GLN1 < Fragment 5 > A TYR52
+	A GLY53 < Fragment 6 > A TRP82
+	A LYS83 < Fragment 7 > A SER100
+	A ASP101 < Fragment 8 > A SER127
+	A GLY134 < Fragment 9 > A LYS214
+	L ASP1 < Fragment 10 > L GLU213
+	B ASP1 < Fragment 11 > B GLY212
+
+##########################################
+[+] Parsed structure file 4nrz (4 chains, 856 residues)
+[+] No. of intermolecular contacts: 283
+[+] No. of charged-charged contacts: 6.0
+[+] No. of charged-polar contacts: 27.0
+[+] No. of charged-apolar contacts: 39.0
+[+] No. of polar-polar contacts: 18.0
+[+] No. of apolar-polar contacts: 82.0
+[+] No. of apolar-apolar contacts: 111.0
+[+] Percentage of apolar NIS residues: 36.43
+[+] Percentage of charged NIS residues: 20.84
+[++] Predicted binding affinity (kcal.mol-1):    -25.8
+[++] Predicted dissociation constant (M) at 25.0˚C:  1.2e-19
+[!] Structure contains gaps:
+	H GLN1 < Fragment 0 > H TYR52
+	H GLY53 < Fragment 1 > H TRP82
+	H LYS83 < Fragment 2 > H SER100
+	H ASP101 < Fragment 3 > H LYS214
+	L ASP1 < Fragment 4 > L GLU213
+	A GLN1 < Fragment 5 > A TYR52
+	A GLY53 < Fragment 6 > A TRP82
+	A LYS83 < Fragment 7 > A SER100
+	A ASP101 < Fragment 8 > A THR131
+	A GLY134 < Fragment 9 > A LYS214
+	B ASP1 < Fragment 10 > B ALA153
+	B SER159 < Fragment 11 > B GLY212
+	D GLN1 < Fragment 12 > D SER104
+	D THR111 < Fragment 13 > D ASP234
+	E ASP1 < Fragment 14 > E VAL150
+	E ASN152 < Fragment 15 > E GLY212
+	P ASN656 < Fragment 16 > P LEU669
+	C ASN656 < Fragment 17 > C SER668
+
+##########################################
+[+] Parsed structure file 4nrx (8 chains, 1326 residues)
+[+] No. of intermolecular contacts: 696
+[+] No. of charged-charged contacts: 38.0
+[+] No. of charged-polar contacts: 98.0
+[+] No. of charged-apolar contacts: 87.0
+[+] No. of polar-polar contacts: 69.0
+[+] No. of apolar-polar contacts: 195.0
+[+] No. of apolar-apolar contacts: 209.0
+[+] Percentage of apolar NIS residues: 35.14
+[+] Percentage of charged NIS residues: 20.63
+[++] Predicted binding affinity (kcal.mol-1):    -49.5
+[++] Predicted dissociation constant (M) at 25.0˚C:  4.7e-37
+[!] Structure contains gaps:
+	L ASP1 < Fragment 0 > L HIS31
+	L GLY34 < Fragment 1 > L LEU52
+	L ASP65 < Fragment 2 > L GLY217
+	H ASP1 < Fragment 3 > H SER127
+	H GLY134 < Fragment 4 > H LYS214
+
+##########################################
+[+] Parsed structure file 5e2u (2 chains, 411 residues)
+[+] No. of intermolecular contacts: 130
+[+] No. of charged-charged contacts: 3.0
+[+] No. of charged-polar contacts: 12.0
+[+] No. of charged-apolar contacts: 15.0
+[+] No. of polar-polar contacts: 11.0
+[+] No. of apolar-polar contacts: 49.0
+[+] No. of apolar-apolar contacts: 40.0
+[+] Percentage of apolar NIS residues: 35.35
+[+] Percentage of charged NIS residues: 20.38
+[++] Predicted binding affinity (kcal.mol-1):    -17.3
+[++] Predicted dissociation constant (M) at 25.0˚C:  2.2e-13
+##########################################
+[+] Parsed structure file 5e03 (1 chains, 113 residues)
